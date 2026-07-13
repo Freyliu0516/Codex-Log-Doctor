@@ -11,4 +11,4 @@
 - Filesystem and storage-controller behavior can weaken assumptions around power-loss durability.
 - Benchmark timing, RSS, and write-amplification values are host-specific functional evidence, not universal performance targets.
 - The project cannot estimate remaining SSD life, device-level NAND writes, or health impact.
-- The current verification snapshot is local and not yet bound to a public commit, signed release, SBOM, provenance statement, or immutable CI run.
+- The current verification snapshot is bound to an exact source commit, but it is not yet a signed release and has no SBOM, provenance statement, upstream patch commit, or immutable CI run.

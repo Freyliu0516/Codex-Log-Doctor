@@ -1,22 +1,11 @@
 name=doctor-tests
-started_at=2026-07-13T16:25:51.7489374+00:00
-ended_at=2026-07-13T16:26:15.3199553+00:00
+started_at=2026-07-13T17:17:29.5820379+00:00
+ended_at=2026-07-13T17:17:32.8601680+00:00
 exit_code=0
 working_directory=$REPO
 command=cargo.exe test --workspace --all-targets --locked --no-fail-fast
 --- output ---
-   Compiling libsqlite3-sys v0.30.1
-   Compiling zstd-sys v2.0.16+zstd.1.5.7
-   Compiling zstd-safe v7.2.4
-   Compiling zstd v0.13.3
-   Compiling rusqlite v0.32.1
-   Compiling doctor-sqlite v1.0.0 ($REPO\crates\doctor-sqlite)
-   Compiling doctor-test-support v1.0.0 ($REPO\crates\doctor-test-support)
-   Compiling doctor-maintenance v1.0.0 ($REPO\crates\doctor-maintenance)
-   Compiling doctor-agent v1.0.0 ($REPO\crates\doctor-agent)
-   Compiling doctor-benchmark v1.0.0 ($REPO\crates\doctor-benchmark)
-   Compiling doctor-cli v1.0.0 ($REPO\crates\doctor-cli)
-    Finished `test` profile [unoptimized + debuginfo] target(s) in 20.05s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.76s
      Running unittests src\lib.rs (target\debug\deps\doctor_agent-ae98ca8e03ed69c8.exe)
 
 running 2 tests
@@ -38,7 +27,7 @@ test tests::catalog_exactly_matches_the_proposal ... ok
 test tests::interactive_baseline_runs_content_blind ... ok
 test tests::fault_scenarios_preserve_or_restore_committed_data ... ok
 
-test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.35s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.50s
 
      Running unittests src\main.rs (target\debug\deps\codex_log_bench-ab19b60256a70741.exe)
 
@@ -75,8 +64,8 @@ test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 
 running 10 tests
 test tests::replacement_transaction_drop_restores_every_phase ... ok
-test tests::refuses_running_codex_before_writing ... ok
 test tests::plans_are_stable_across_repeated_rendering ... ok
+test tests::refuses_running_codex_before_writing ... ok
 test tests::failed_replacement_verification_restores_original ... ok
 test tests::unknown_trigger_fails_closed ... ok
 test tests::doctor_prefixed_unknown_trigger_fails_closed ... ok
@@ -85,7 +74,7 @@ test tests::compact_atomically_replaces_and_preserves_data ... ok
 test tests::purge_is_batched_and_rollback_restores_rows ... ok
 test tests::rollback_recovers_a_corrupted_active_database ... ok
 
-test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
 
      Running unittests src\lib.rs (target\debug\deps\doctor_notify-e5c899eb2494a73a.exe)
 
@@ -105,8 +94,8 @@ test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
      Running unittests src\lib.rs (target\debug\deps\doctor_policy-81349315c1a908b1.exe)
 
 running 3 tests
-test tests::churn_requires_three_consecutive_windows ... ok
 test tests::process_restart_resets_write_baseline ... ok
+test tests::churn_requires_three_consecutive_windows ... ok
 test tests::trace_severity_uses_estimated_byte_ratio ... ok
 
 test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
@@ -114,12 +103,12 @@ test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
      Running unittests src\lib.rs (target\debug\deps\doctor_privacy-001c2c1bcf546e3e.exe)
 
 running 4 tests
-test tests::report_salt_is_stable_but_namespaced ... ok
 test tests::path_never_contains_username_or_project ... ok
+test tests::report_salt_is_stable_but_namespaced ... ok
 test tests::strips_prohibited_fields_and_secrets ... ok
 test tests::final_scanner_removes_windows_and_unix_home_paths ... ok
 
-test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
 
      Running unittests src\lib.rs (target\debug\deps\doctor_report-842f7e89defdfe5a.exe)
 
@@ -128,19 +117,19 @@ test tests::bundle_rejects_untrusted_extra_content ... ok
 test tests::bundle_contains_only_sanitized_reports ... ok
 test tests::bundle_can_be_age_encrypted ... ok
 
-test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
 
      Running unittests src\lib.rs (target\debug\deps\doctor_sqlite-b09a0178319d3877.exe)
 
 running 6 tests
 test tests::fingerprint_is_deterministic ... ok
-test tests::safe_reader_reads_metadata_without_body ... ok
 test tests::sqlite_uri_is_explicitly_read_only ... ok
-test tests::doctor_guard_is_removed_from_base_fingerprint ... ok
+test tests::safe_reader_reads_metadata_without_body ... ok
 test tests::unknown_trigger_makes_schema_unsupported ... ok
 test tests::doctor_prefixed_unknown_trigger_fails_closed ... ok
+test tests::doctor_guard_is_removed_from_base_fingerprint ... ok
 
-test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
 
      Running unittests src\lib.rs (target\debug\deps\doctor_test_support-e4698379c27f9526.exe)
 
@@ -153,5 +142,5 @@ test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 running 1 test
 test tests::renders_snapshot ... ok
 
-test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
 

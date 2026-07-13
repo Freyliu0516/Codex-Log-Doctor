@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "release": "1.0.0",
-  "status": "local_validation_pass_public_evidence_incomplete",
+  "status": "local_validation_pass_source_commit_bound_public_release_evidence_incomplete",
   "source": {
     "codex_base_commit": "ea0fd84d948097761d0e8f14ae1e098ae0ed8eed",
     "codex_patch_commit": null,
-    "log_doctor_commit": null,
+    "log_doctor_commit": "a6c51c9e6113bcaec71d06065c533ba630888c19",
     "cargo_lock_sha256": "CF6A07E59045E7C4318C60BD04BCB94A24F62FF1BCC588D08981D8B391CE6C84",
     "upstream_patch_sha256": "C34EF79463655BDC8D3630CE9EFAA5CE86B7E49BFB53B3550D3656861D21137B"
   },
@@ -18,8 +18,8 @@
     "build_profile": "release"
   },
   "local_core_run": {
-    "started_at": "2026-07-13T16:25:46.3327010+00:00",
-    "ended_at": "2026-07-13T16:28:11.2301611+00:00",
+    "started_at": "2026-07-13T17:17:27.0084262+00:00",
+    "ended_at": "2026-07-13T17:18:13.3869701+00:00",
     "fmt": "PASS",
     "clippy": "PASS",
     "tests": {
@@ -80,8 +80,8 @@
   "binaries": [
     {
       "name": "codex-log-doctor.exe",
-      "bytes": 6154240,
-      "sha256": "E2087B6CC571C6BDB38431FAA1ECB35A3C9E0267469A0103F0AFDA67DDF32912"
+      "bytes": 6154752,
+      "sha256": "CBD8F27785378B23F1D4B86FA721482467A9AB27339E8AC37000BAB733135DAF"
     },
     {
       "name": "codex-log-agent.exe",
@@ -91,7 +91,7 @@
     {
       "name": "codex-log-bench.exe",
       "bytes": 4836864,
-      "sha256": "E1574494340810CA0AC4AA52017474365760E54FD279636674CA317DD26E2480"
+      "sha256": "3728B12C8297EAC2BF83949BE5717CD4BAD8DAAA2469A384845FD1033AC7029E"
     }
   ],
   "public_evidence": {
