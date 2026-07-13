@@ -59,8 +59,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@nightly
-      - uses: taiki-e/install-action@v2
-        with:
-          tool: cargo-fuzz
+      - name: Install cargo-fuzz for the GNU host
+        run: cargo +nightly install cargo-fuzz --version 0.13.2 --locked
       - name: Compile privacy fuzz target
         run: cargo +nightly fuzz build privacy_json
