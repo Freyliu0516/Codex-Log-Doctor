@@ -1,0 +1,13 @@
+[build]
+target-dir = "target"
+
+[net]
+retry = 10
+git-fetch-with-cli = true
+
+[registries.crates-io]
+protocol = "sparse"
+
+[target.x86_64-pc-windows-gnu]
+linker = "x86_64-w64-mingw32-gcc.exe"
+rustflags = ["-C", "link-self-contained=no"]

@@ -1,0 +1,13 @@
+# Run from the pinned Codex checkout.
+git rev-parse HEAD
+git apply --check ../codex-log-doctor/upstream/patches/codex-persistent-log-filter.patch
+git apply ../codex-log-doctor/upstream/patches/codex-persistent-log-filter.patch
+
+cd codex-rs
+cargo fmt --all -- --check
+cargo test -p codex-state --locked --no-fail-fast
+cargo test -p codex-state sqlite_sink_drops_low_level_opentelemetry_sdk_logs --locked
+cargo clippy -p codex-state --all-targets --no-deps --locked -- -D warnings
+
+# On the already-patched local tree, this confirms patch equivalence.
+git apply --check --reverse ../../codex-log-doctor/upstream/patches/codex-persistent-log-filter.patch

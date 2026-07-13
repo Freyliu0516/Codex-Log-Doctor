@@ -1,0 +1,21 @@
+[package]
+name = "doctor-report"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+age.workspace = true
+chrono.workspace = true
+doctor-core = { path = "../doctor-core", version = "=1.0.0" }
+doctor-privacy = { path = "../doctor-privacy", version = "=1.0.0" }
+serde.workspace = true
+serde_json.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,33 @@
+﻿{
+    "schema_version":  1,
+    "release":  "1.0.0",
+    "started_at":  "2026-07-13T16:25:46.3327010+00:00",
+    "ended_at":  "2026-07-13T16:28:11.2301611+00:00",
+    "operating_system":  "Microsoft Windows NT 10.0.26200.0",
+    "architecture":  "x64",
+    "build_profile":  "release",
+    "rust":  "rustc 1.95.0 (59807616e 2026-04-14)",
+    "cargo":  "cargo 1.95.0 (f2d3ce0bd 2026-03-21)",
+    "cargo_lock_sha256":  "CF6A07E59045E7C4318C60BD04BCB94A24F62FF1BCC588D08981D8B391CE6C84",
+    "log_doctor_commit":  null,
+    "codex_base_commit":  "ea0fd84d948097761d0e8f14ae1e098ae0ed8eed",
+    "codex_patch_commit":  null,
+    "public_evidence_complete":  false,
+    "binaries":  [
+                     {
+                         "name":  "codex-log-doctor.exe",
+                         "bytes":  6154240,
+                         "sha256":  "E2087B6CC571C6BDB38431FAA1ECB35A3C9E0267469A0103F0AFDA67DDF32912"
+                     },
+                     {
+                         "name":  "codex-log-agent.exe",
+                         "bytes":  3892224,
+                         "sha256":  "9E95BCE5EB1DF6C1ABE3CE35D9E2C3CD0218263479273F7CC346A5769B21E813"
+                     },
+                     {
+                         "name":  "codex-log-bench.exe",
+                         "bytes":  4836864,
+                         "sha256":  "E1574494340810CA0AC4AA52017474365760E54FD279636674CA317DD26E2480"
+                     }
+                 ]
+}

@@ -1,0 +1,35 @@
+[package]
+name = "doctor-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "codex-log-doctor"
+path = "src/main.rs"
+
+[dependencies]
+chrono.workspace = true
+clap.workspace = true
+directories.workspace = true
+doctor-agent = { path = "../doctor-agent", version = "=1.0.0" }
+doctor-benchmark = { path = "../doctor-benchmark", version = "=1.0.0" }
+doctor-config = { path = "../doctor-config", version = "=1.0.0" }
+doctor-core = { path = "../doctor-core", version = "=1.0.0" }
+doctor-maintenance = { path = "../doctor-maintenance", version = "=1.0.0" }
+doctor-os = { path = "../doctor-os", version = "=1.0.0" }
+doctor-policy = { path = "../doctor-policy", version = "=1.0.0" }
+doctor-privacy = { path = "../doctor-privacy", version = "=1.0.0" }
+doctor-report = { path = "../doctor-report", version = "=1.0.0" }
+doctor-sqlite = { path = "../doctor-sqlite", version = "=1.0.0" }
+doctor-tui = { path = "../doctor-tui", version = "=1.0.0" }
+rusqlite.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+doctor-test-support = { path = "../doctor-test-support", version = "=1.0.0" }
+tempfile.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,26 @@
+# Codex Log Doctor local core run
+cargo fmt --all -- --check
+cargo clippy --workspace --all-targets --locked -- -D warnings
+cargo test --workspace --all-targets --locked --no-fail-fast
+cargo build --workspace --release --locked
+target/release/codex-log-bench --scenario all
+
+# Reproducible Windows capture wrapper
+powershell -ExecutionPolicy Bypass -File scripts/capture-verification.ps1
+
+# Include the pinned Codex state checks when the sibling checkout is available
+powershell -ExecutionPolicy Bypass -File scripts/capture-verification.ps1 -IncludeUpstream
+
+# Upstream Codex checks from codex-github/codex-rs
+cargo fmt --all -- --check
+cargo test -p codex-state --locked --no-fail-fast
+cargo test -p codex-state sqlite_sink_drops_low_level_opentelemetry_sdk_logs --locked
+cargo clippy -p codex-state --all-targets --no-deps --locked -- -D warnings
+git apply --check --reverse ../../codex-log-doctor/upstream/patches/codex-persistent-log-filter.patch
+
+# Supply-chain checks
+cargo audit
+cargo deny --offline check
+
+# Binary integrity on Windows
+Get-FileHash -Algorithm SHA256 target/release/codex-log-doctor.exe,target/release/codex-log-agent.exe,target/release/codex-log-bench.exe

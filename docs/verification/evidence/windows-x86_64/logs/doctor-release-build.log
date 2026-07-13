@@ -1,0 +1,19 @@
+name=doctor-release-build
+started_at=2026-07-13T16:26:15.3526415+00:00
+ended_at=2026-07-13T16:28:06.8490071+00:00
+exit_code=0
+working_directory=$REPO
+command=cargo.exe build --workspace --release --locked
+--- output ---
+   Compiling libsqlite3-sys v0.30.1
+   Compiling zstd-sys v2.0.16+zstd.1.5.7
+   Compiling zstd-safe v7.2.4
+   Compiling zstd v0.13.3
+   Compiling rusqlite v0.32.1
+   Compiling doctor-sqlite v1.0.0 ($REPO\crates\doctor-sqlite)
+   Compiling doctor-maintenance v1.0.0 ($REPO\crates\doctor-maintenance)
+   Compiling doctor-test-support v1.0.0 ($REPO\crates\doctor-test-support)
+   Compiling doctor-agent v1.0.0 ($REPO\crates\doctor-agent)
+   Compiling doctor-benchmark v1.0.0 ($REPO\crates\doctor-benchmark)
+   Compiling doctor-cli v1.0.0 ($REPO\crates\doctor-cli)
+    Finished `release` profile [optimized] target(s) in 1m 51s

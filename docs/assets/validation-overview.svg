@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1220" viewBox="0 0 1500 1220" role="img" aria-labelledby="title desc">
+  <title id="title">Codex Log Doctor validation snapshot</title>
+  <desc id="desc">All eighteen benchmark scenarios passed. The chart shows persisted and dropped event ratios and a checklist showing that public commit and release attestations are still missing.</desc>
+  <defs>
+    <style>
+      .title { font: 700 34px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 17px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #475569; }
+      .section { font: 700 22px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .metric { font: 700 32px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .metric-label { font: 400 15px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #475569; }
+      .head { font: 600 14px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #475569; letter-spacing: .4px; }
+      .row { font: 400 14px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #1e293b; }
+      .row-id { font: 700 14px "Segoe UI", sans-serif; fill: #0f172a; }
+      .count { font: 400 13px "Cascadia Mono", Consolas, monospace; fill: #334155; }
+      .check { font: 600 15px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #1e293b; }
+      .small { font: 400 13px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #64748b; }
+      .mono { font: 400 12px "Cascadia Mono", Consolas, monospace; fill: #334155; }
+    </style>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <rect width="1500" height="1220" fill="#f8fafc"/>
+  <text class="title" x="56" y="58">Codex Log Doctor · Validation Snapshot</text>
+  <text class="subtitle" x="56" y="90">2026-07-14 · Windows x86_64 · v1.0.0 · local evidence only</text>
+
+  <g filter="url(#shadow)">
+    <rect x="56" y="120" width="430" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="535" y="120" width="430" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="1014" y="120" width="430" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <circle cx="88" cy="154" r="10" fill="#16a34a"/>
+  <text class="metric" x="112" y="166">18 / 18</text>
+  <text class="metric-label" x="88" y="199">benchmark scenarios passed</text>
+  <circle cx="567" cy="154" r="10" fill="#16a34a"/>
+  <text class="metric" x="591" y="166">155</text>
+  <text class="metric-label" x="567" y="199">upstream codex-state tests passed</text>
+  <circle cx="1046" cy="154" r="10" fill="#2563eb"/>
+  <text class="metric" x="1070" y="166">3</text>
+  <text class="metric-label" x="1046" y="199">release binary SHA-256 hashes recorded</text>
+
+  <text class="section" x="56" y="274">B01-B18 event disposition</text>
+  <text class="head" x="56" y="306">ID</text>
+  <text class="head" x="102" y="306">SCENARIO</text>
+  <text class="head" x="362" y="306">PERSISTED / DROPPED SHARE</text>
+  <text class="head" x="858" y="306">PERSISTED / EMITTED</text>
+
+  <g>
+    <text class="row-id" x="56" y="338">B01</text><text class="row" x="102" y="338">idle-app-server-60m</text><rect x="362" y="324" width="480" height="16" rx="8" fill="#e2e8f0"/><text class="small" x="602" y="337" text-anchor="middle">no writes</text><text class="count" x="858" y="338">0 / 0</text>
+    <text class="row-id" x="56" y="379">B02</text><text class="row" x="102" y="379">interactive-short-turns</text><rect x="362" y="365" width="480" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="379">600 / 600</text>
+    <text class="row-id" x="56" y="420">B03</text><text class="row" x="102" y="420">long-streaming-response</text><rect x="362" y="406" width="480" height="16" rx="8" fill="#f59e0b"/><rect x="362" y="406" width="2" height="16" rx="1" fill="#16a34a"/><text class="count" x="858" y="420">1 / 100,001</text>
+    <text class="row-id" x="56" y="461">B04</text><text class="row" x="102" y="461">websocket-frame-storm</text><rect x="362" y="447" width="480" height="16" rx="8" fill="#f59e0b"/><text class="count" x="858" y="461">0 / 100,000</text>
+    <text class="row-id" x="56" y="502">B05</text><text class="row" x="102" y="502">sse-delta-storm</text><rect x="362" y="488" width="480" height="16" rx="8" fill="#f59e0b"/><text class="count" x="858" y="502">0 / 100,000</text>
+    <text class="row-id" x="56" y="543">B06</text><text class="row" x="102" y="543">mcp-high-frequency</text><rect x="362" y="529" width="480" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="543">10,000 / 10,000</text>
+    <text class="row-id" x="56" y="584">B07</text><text class="row" x="102" y="584">multi-process-4</text><rect x="362" y="570" width="480" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="584">1,000 / 1,000</text>
+    <text class="row-id" x="56" y="625">B08</text><text class="row" x="102" y="625">multi-process-16</text><rect x="362" y="611" width="480" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="625">4,000 / 4,000</text>
+    <text class="row-id" x="56" y="666">B09</text><text class="row" x="102" y="666">queue-overflow</text><rect x="362" y="652" width="480" height="16" rx="8" fill="#f59e0b"/><rect x="362" y="652" width="2.5" height="16" rx="1" fill="#16a34a"/><text class="count" x="858" y="666">512 / 100,000</text>
+    <text class="row-id" x="56" y="707">B10</text><text class="row" x="102" y="707">database-near-cap</text><rect x="362" y="693" width="480" height="16" rx="8" fill="#f59e0b"/><rect x="362" y="693" width="2" height="16" rx="1" fill="#16a34a"/><text class="count" x="858" y="707">1 / 2,000</text>
+    <text class="row-id" x="56" y="748">B11</text><text class="row" x="102" y="748">wal-checkpoint-contention</text><rect x="362" y="734" width="480" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="748">2,000 / 2,000</text>
+    <text class="row-id" x="56" y="789">B12</text><text class="row" x="102" y="789">restart-loop</text><rect x="362" y="775" width="480" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="789">1,000 / 1,000</text>
+    <text class="row-id" x="56" y="830">B13</text><text class="row" x="102" y="830">feedback-bundle</text><rect x="362" y="816" width="480" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="830">1,000 / 1,000</text>
+    <text class="row-id" x="56" y="871">B14</text><text class="row" x="102" y="871">diagnostic-mode-expiry</text><rect x="362" y="857" width="480" height="16" rx="8" fill="#f59e0b"/><rect x="362" y="857" width="241" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="871">101 / 201</text>
+    <text class="row-id" x="56" y="912">B15</text><text class="row" x="102" y="912">crash-during-flush</text><rect x="362" y="898" width="480" height="16" rx="8" fill="#f59e0b"/><rect x="362" y="898" width="317" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="912">1,000 / 1,512</text>
+    <text class="row-id" x="56" y="953">B16</text><text class="row" x="102" y="953">power-loss-simulation</text><rect x="362" y="939" width="480" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="953">10,000 / 10,000</text>
+    <text class="row-id" x="56" y="994">B17</text><text class="row" x="102" y="994">unknown-schema</text><rect x="362" y="980" width="480" height="16" rx="8" fill="#e2e8f0"/><text class="small" x="602" y="993" text-anchor="middle">observation only</text><text class="count" x="858" y="994">0 / 0</text>
+    <text class="row-id" x="56" y="1035">B18</text><text class="row" x="102" y="1035">large-payload-redaction</text><rect x="362" y="1021" width="480" height="16" rx="8" fill="#16a34a"/><text class="count" x="858" y="1035">1 / 1</text>
+  </g>
+
+  <g>
+    <rect x="56" y="1081" width="14" height="14" rx="3" fill="#16a34a"/><text class="small" x="78" y="1093">persisted as expected</text>
+    <rect x="250" y="1081" width="14" height="14" rx="3" fill="#f59e0b"/><text class="small" x="272" y="1093">intentionally filtered / dropped</text>
+    <rect x="516" y="1081" width="14" height="14" rx="3" fill="#e2e8f0"/><text class="small" x="538" y="1093">zero-event structural scenario</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1055" y="265" width="389" height="809" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <text class="section" x="1083" y="306">Evidence-chain readiness</text>
+  <text class="small" x="1083" y="333">Local checks are strong; publication is incomplete.</text>
+
+  <circle cx="1098" cy="381" r="14" fill="#dcfce7"/><path d="M1091 381l5 5 9-11" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text class="check" x="1124" y="386">Official base commit recorded</text>
+  <text class="mono" x="1124" y="407">ea0fd84d9480…</text>
+
+  <circle cx="1098" cy="453" r="14" fill="#dcfce7"/><path d="M1091 453l5 5 9-11" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text class="check" x="1124" y="458">Upstream regression passed</text>
+  <text class="small" x="1124" y="479">WARN retained; 200k low-level events dropped</text>
+
+  <circle cx="1098" cy="525" r="14" fill="#dcfce7"/><path d="M1091 525l5 5 9-11" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text class="check" x="1124" y="530">Project gates + B01-B18 pass</text>
+  <text class="small" x="1124" y="551">fmt · clippy · tests · release build</text>
+
+  <circle cx="1098" cy="597" r="14" fill="#dcfce7"/><path d="M1091 597l5 5 9-11" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text class="check" x="1124" y="602">Release binaries hashed</text>
+  <text class="small" x="1124" y="623">3 local SHA-256 values recorded</text>
+
+  <circle cx="1098" cy="669" r="14" fill="#dcfce7"/><path d="M1091 669l5 5 9-11" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text class="check" x="1124" y="674">Independent Codex review PASS</text>
+  <text class="small" x="1124" y="695">CLI v0.144.3 · read-only sandbox</text>
+
+  <circle cx="1098" cy="741" r="14" fill="#fee2e2"/><path d="M1092 735l12 12m0-12l-12 12" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/><text class="check" x="1124" y="746">Source commits missing</text>
+  <text class="small" x="1124" y="767">Doctor repo unborn; Codex patch uncommitted</text>
+
+  <circle cx="1098" cy="813" r="14" fill="#fee2e2"/><path d="M1092 807l12 12m0-12l-12 12" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/><text class="check" x="1124" y="818">Public proof missing</text>
+  <text class="small" x="1124" y="839">No tag · SBOM · provenance · signature · URL</text>
+
+  <line x1="1083" y1="876" x2="1416" y2="876" stroke="#e2e8f0"/>
+  <text class="head" x="1083" y="910">LOCAL BINARY HASH PREFIXES</text>
+  <text class="mono" x="1083" y="940">doctor   E2087B6CC571…</text>
+  <text class="mono" x="1083" y="968">agent    9E95BCE5EB1D…</text>
+  <text class="mono" x="1083" y="996">bench    E15744943408…</text>
+
+  <rect x="1055" y="1117" width="389" height="58" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+  <text class="check" x="1083" y="1143" fill="#9a3412">PASS tests ≠ public proof</text>
+  <text class="small" x="1083" y="1165">Commit, clean build and attestation must close the chain.</text>
+
+  <text class="small" x="56" y="1170">Exact commands, full hashes, limitations and the 18-row numeric table are in docs/verification/v1.0.0.md.</text>
+</svg>

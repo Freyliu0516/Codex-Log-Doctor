@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:codex-log-doctor:schema:report:v1",
+  "title": "Codex Log Doctor report v1",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "environment", "database", "findings", "privacy"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "environment": { "type": "object" },
+    "database": { "type": "object" },
+    "findings": { "type": "array" },
+    "skipped_samples": { "type": "integer", "minimum": 0 },
+    "privacy": { "type": "object" }
+  },
+  "additionalProperties": false
+}

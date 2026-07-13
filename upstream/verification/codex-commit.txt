@@ -1,0 +1,7 @@
+Codex repository: https://github.com/openai/codex
+Base commit: ea0fd84d948097761d0e8f14ae1e098ae0ed8eed
+Patch commit: UNCOMMITTED
+Patch status: applied to the local working tree only
+
+The base commit is immutable. The patched tree is not yet bound to a commit,
+tag, published binary, or public pull request.

@@ -1,0 +1,36 @@
+name: Feature request
+description: Propose a focused user-tool, evidence, or upstream-reference improvement
+title: "feature: "
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Repository responsibility
+      options:
+        - User tool and safety
+        - Auditable verification evidence
+        - Upstream reference implementation
+        - Packaging or documentation
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Explain the user or review problem without including private logs.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed scope
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety and privacy impact
+      description: State whether this adds data fields, write authority, network access, dependencies, or new release artifacts.
+    validations:
+      required: true

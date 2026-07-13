@@ -1,0 +1,7 @@
+C34EF79463655BDC8D3630CE9EFAA5CE86B7E49BFB53B3550D3656861D21137B  patches/codex-persistent-log-filter.patch
+A2340016D1B589ACA4130004362747106E493B4B650857D8DED19A93FBBCE8A5  patched/codex-rs/state/src/log_db.rs
+CD695BA2E561A285A9C0F8AB8F9458222198E8045C11FD4A20325C159B7C3296  patched/codex-rs/state/src/log_db_filter_tests.rs
+
+# The two patched source files live in the separate pinned Codex checkout and
+# are not distributed from this repository. Their hashes identify the locally
+# tested bytes. No patched codex-cli binary hash exists.

@@ -1,0 +1,45 @@
+schema_version = 1
+
+[sampling]
+interval_ms = 1000
+recent_rows = 10000
+busy_timeout_ms = 50
+confirmation_windows = 3
+
+[thresholds]
+warning_write_bytes_per_second = 262144.0
+critical_write_bytes_per_second = 2097152.0
+database_warning_bytes = 268435456
+wal_warning_bytes = 67108864
+freelist_warning_ratio = 0.30
+trace_info_ratio = 0.25
+trace_warning_ratio = 0.50
+trace_critical_ratio = 0.75
+churn_min_inserts = 100
+churn_min_ratio = 10.0
+
+[privacy]
+include_content = false
+redact_paths = true
+scan_secrets = true
+allow_no_redact = false
+
+[agent]
+history_enabled = false
+retention_days = 7
+max_daily_bytes = 5242880
+max_total_bytes = 52428800
+notification_cooldown_seconds = 300
+
+[maintenance]
+require_stopped_codex = true
+require_backup = true
+purge_batch_rows = 5000
+purge_sleep_ms = 25
+
+[adapter]
+supported_fingerprints = []
+supported_codex_versions = []
+
+[updates]
+enabled = false

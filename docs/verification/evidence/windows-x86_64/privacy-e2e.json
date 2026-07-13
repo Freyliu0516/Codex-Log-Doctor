@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-07-13T16:53:42.6498560+00:00",
+  "ended_at": "2026-07-13T16:53:42.9196612+00:00",
+  "command_exit_code": 2,
+  "exit_code_meaning": "expected findings were reported",
+  "source_sha256_before": "17E1D1ECAA5B7E1A6DC3018153FF84A51F63E3B611B242F6A5E229BB4DC10E92",
+  "source_sha256_after": "17E1D1ECAA5B7E1A6DC3018153FF84A51F63E3B611B242F6A5E229BB4DC10E92",
+  "source_hash_unchanged": true,
+  "report_canary_hits": 0,
+  "support_bundle_canary_hits": 0,
+  "report_sha256": "41A17F419E5B96B15B7DF720A3B3B3390B59992E52FAA9E12011A47E50751B94",
+  "support_bundle_sha256": "B71011AA8F3252C4BA80A51812AE417BD78B5D85DF7CDA2538CCDD9D450EFBB2",
+  "sensitive_artifacts_in_repository": false
+}

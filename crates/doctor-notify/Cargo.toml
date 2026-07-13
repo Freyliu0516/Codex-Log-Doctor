@@ -1,0 +1,12 @@
+[package]
+name = "doctor-notify"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+doctor-core = { path = "../doctor-core", version = "=1.0.0" }
+
+[lints]
+workspace = true

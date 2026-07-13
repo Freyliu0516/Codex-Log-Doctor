@@ -1,0 +1,9 @@
+Operating system: Microsoft Windows 11, version 10.0.26200, x86_64
+Rust: rustc 1.95.0 (59807616e 2026-04-14)
+Rust host: x86_64-pc-windows-gnu
+LLVM: 22.1.2
+Cargo: cargo 1.95.0 (f2d3ce0bd 2026-03-21)
+Build profile: test / dev
+
+The complete codex-cli binary was not produced from the patched tree. The
+modified codex-state crate and its regression test were compiled and tested.

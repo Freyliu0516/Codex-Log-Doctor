@@ -1,0 +1,28 @@
+name: codex-log-doctor
+arch: amd64
+platform: linux
+version: __VERSION__
+section: utils
+priority: optional
+maintainer: Codex Log Doctor contributors
+description: Content-blind diagnostics and reversible maintenance for Codex SQLite logging.
+vendor: Codex Log Doctor contributors
+homepage: https://github.com/__REPOSITORY__
+license: MIT OR Apache-2.0
+contents:
+  - src: dist/linux/codex-log-doctor
+    dst: /usr/bin/codex-log-doctor
+    file_info:
+      mode: 0755
+  - src: dist/linux/codex-log-agent
+    dst: /usr/bin/codex-log-agent
+    file_info:
+      mode: 0755
+  - src: dist/linux/codex-log-bench
+    dst: /usr/bin/codex-log-bench
+    file_info:
+      mode: 0755
+  - src: LICENSE-MIT
+    dst: /usr/share/licenses/codex-log-doctor/LICENSE-MIT
+  - src: LICENSE-APACHE
+    dst: /usr/share/licenses/codex-log-doctor/LICENSE-APACHE

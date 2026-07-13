@@ -1,0 +1,22 @@
+PackageIdentifier: Community.CodexLogDoctor
+PackageVersion: __VERSION__
+PackageLocale: en-US
+Publisher: Codex Log Doctor contributors
+PackageName: Codex Log Doctor
+License: MIT OR Apache-2.0
+ShortDescription: Content-blind diagnostics for Codex SQLite logging
+InstallerType: zip
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/__REPOSITORY__/releases/download/__TAG__/codex-log-doctor-x86_64-pc-windows-msvc.zip
+    InstallerSha256: __WINDOWS_SHA256__
+    NestedInstallerType: portable
+    NestedInstallerFiles:
+      - RelativeFilePath: codex-log-doctor.exe
+        PortableCommandAlias: codex-log-doctor
+      - RelativeFilePath: codex-log-agent.exe
+        PortableCommandAlias: codex-log-agent
+      - RelativeFilePath: codex-log-bench.exe
+        PortableCommandAlias: codex-log-bench
+ManifestType: singleton
+ManifestVersion: 1.9.0

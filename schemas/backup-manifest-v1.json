@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:codex-log-doctor:schema:backup-manifest:v1",
+  "title": "Codex Log Doctor backup manifest v1",
+  "type": "object",
+  "required": ["schema_version", "created_at", "operation", "source_fingerprint", "source_bytes", "backup_path", "backup_sha256", "quick_check", "tool_version"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "created_at": { "type": "string", "format": "date-time" },
+    "operation": { "type": "string" },
+    "source_fingerprint": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "source_bytes": { "type": "integer", "minimum": 0 },
+    "backup_path": { "type": "string" },
+    "backup_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "quick_check": { "const": "ok" },
+    "tool_version": { "type": "string" }
+  },
+  "additionalProperties": false
+}

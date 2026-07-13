@@ -1,0 +1,15 @@
+name=doctor-clippy
+started_at=2026-07-13T16:25:46.6947412+00:00
+ended_at=2026-07-13T16:25:51.7381974+00:00
+exit_code=0
+working_directory=$REPO
+command=cargo.exe clippy --workspace --all-targets --locked -- -D warnings
+--- output ---
+    Checking rusqlite v0.32.1
+    Checking doctor-sqlite v1.0.0 ($REPO\crates\doctor-sqlite)
+    Checking doctor-test-support v1.0.0 ($REPO\crates\doctor-test-support)
+    Checking doctor-maintenance v1.0.0 ($REPO\crates\doctor-maintenance)
+    Checking doctor-agent v1.0.0 ($REPO\crates\doctor-agent)
+    Checking doctor-benchmark v1.0.0 ($REPO\crates\doctor-benchmark)
+    Checking doctor-cli v1.0.0 ($REPO\crates\doctor-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.82s
