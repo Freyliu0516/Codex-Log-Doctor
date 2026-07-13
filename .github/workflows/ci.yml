@@ -63,4 +63,4 @@ jobs:
         with:
           tool: cargo-fuzz
       - name: Compile privacy fuzz target
-        run: cargo fuzz build privacy_json
+        run: cargo +nightly fuzz build privacy_json
