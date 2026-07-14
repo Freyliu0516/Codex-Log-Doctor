@@ -44,7 +44,7 @@ tempfile = "3"
 thiserror = "2"
 toml = "0.8"
 walkdir = "2"
-zip = { version = "2", default-features = false, features = ["deflate"] }
+zip = { version = "8", default-features = false, features = ["deflate"] }
 zstd = "0.13"
 zeroize = "1"
 
