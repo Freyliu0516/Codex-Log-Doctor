@@ -95,7 +95,7 @@ jobs:
           "$(go env GOPATH)/bin/nfpm" package --config dist/nfpm.yaml --packager deb --target dist/
           "$(go env GOPATH)/bin/nfpm" package --config dist/nfpm.yaml --packager rpm --target dist/
           "$(go env GOPATH)/bin/nfpm" package --config dist/nfpm.yaml --packager archlinux --target dist/
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: release-${{ matrix.target }}
           path: |
