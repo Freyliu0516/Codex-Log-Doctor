@@ -1,0 +1,43 @@
+name: Schema support request
+description: Request review of an unknown Codex SQLite schema fingerprint
+title: "schema: "
+labels: [schema-support]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Unknown schemas are observation-only. Provide schema metadata from a reviewed report, never the database file or content rows.
+  - type: input
+    id: fingerprint
+    attributes:
+      label: Exact schema fingerprint
+    validations:
+      required: true
+  - type: input
+    id: codex-version
+    attributes:
+      label: Codex version/build
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system and architecture
+    validations:
+      required: true
+  - type: textarea
+    id: schema-metadata
+    attributes:
+      label: Sanitized structural metadata
+      description: Table/column/index/migration names only; remove default values or SQL containing content.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I understand that similarity does not grant write support and a synthetic fixture plus review is required.
+          required: true
+        - label: I have not attached a production database or user content.
+          required: true

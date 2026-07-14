@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:codex-log-doctor:schema:observation:v1",
+  "title": "Codex Log Doctor observation v1",
+  "type": "object",
+  "required": ["schema_version", "timestamp", "process_samples", "database", "environment", "skipped_sample"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "codex_home": { "type": "string" },
+    "process_samples": { "type": "array" },
+    "database": { "type": "object" },
+    "environment": { "type": "object" },
+    "skipped_sample": { "type": "boolean" }
+  },
+  "additionalProperties": false
+}

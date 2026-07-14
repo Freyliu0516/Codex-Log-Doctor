@@ -1,0 +1,8 @@
+schema_version = 1
+id = "codex-sqlite-logs-v2"
+database_patterns = ["logs.sqlite", "logs_*.sqlite"]
+required_columns = ["id", "ts", "level", "target"]
+content_columns = ["feedback_log_body"]
+fingerprint_mode = "runtime-sha256-exact"
+doctor_trigger_prefix = "codex_log_doctor_"
+unknown_schema_policy = "read-only-structure-only"

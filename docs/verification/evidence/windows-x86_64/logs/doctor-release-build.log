@@ -1,0 +1,12 @@
+name=doctor-release-build
+started_at=2026-07-13T17:17:32.8867662+00:00
+ended_at=2026-07-13T17:18:09.4364765+00:00
+exit_code=0
+working_directory=$REPO
+command=cargo.exe build --workspace --release --locked
+--- output ---
+   Compiling doctor-privacy v1.0.0 ($REPO\crates\doctor-privacy)
+   Compiling doctor-report v1.0.0 ($REPO\crates\doctor-report)
+   Compiling doctor-benchmark v1.0.0 ($REPO\crates\doctor-benchmark)
+   Compiling doctor-cli v1.0.0 ($REPO\crates\doctor-cli)
+    Finished `release` profile [optimized] target(s) in 36.41s

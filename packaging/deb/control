@@ -1,0 +1,11 @@
+Package: codex-log-doctor
+Version: __VERSION__
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Codex Log Doctor contributors
+Homepage: https://github.com/__REPOSITORY__
+Depends: libc6 (>= 2.31)
+Description: Content-blind diagnostics for Codex SQLite logging
+ Codex Log Doctor observes SQLite metadata without reading log bodies and
+ provides explicit, backed-up maintenance operations.

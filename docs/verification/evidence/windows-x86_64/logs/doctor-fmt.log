@@ -1,0 +1,7 @@
+name=doctor-fmt
+started_at=2026-07-13T17:17:27.0124283+00:00
+ended_at=2026-07-13T17:17:27.5593878+00:00
+exit_code=0
+working_directory=$REPO
+command=cargo.exe fmt --all -- --check
+--- output ---

@@ -1,0 +1,18 @@
+pkgname=codex-log-doctor
+pkgver=__VERSION__
+pkgrel=1
+pkgdesc='Content-blind diagnostics for Codex SQLite logging'
+arch=('x86_64')
+license=('MIT' 'Apache')
+url='https://github.com/__REPOSITORY__'
+depends=('gcc-libs' 'glibc')
+source=("$pkgname-$pkgver.tar.gz::https://github.com/__REPOSITORY__/releases/download/v$pkgver/codex-log-doctor-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('__LINUX_SHA256__')
+
+package() {
+  install -Dm755 codex-log-doctor "$pkgdir/usr/bin/codex-log-doctor"
+  install -Dm755 codex-log-agent "$pkgdir/usr/bin/codex-log-agent"
+  install -Dm755 codex-log-bench "$pkgdir/usr/bin/codex-log-bench"
+  install -Dm644 LICENSE-MIT "$pkgdir/usr/share/licenses/$pkgname/LICENSE-MIT"
+  install -Dm644 LICENSE-APACHE "$pkgdir/usr/share/licenses/$pkgname/LICENSE-APACHE"
+}

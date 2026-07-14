@@ -1,0 +1,8 @@
+name=doctor-clippy
+started_at=2026-07-13T17:17:27.5941414+00:00
+ended_at=2026-07-13T17:17:29.5705762+00:00
+exit_code=0
+working_directory=$REPO
+command=cargo.exe clippy --workspace --all-targets --locked -- -D warnings
+--- output ---
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.74s

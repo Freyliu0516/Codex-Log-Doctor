@@ -1,0 +1,33 @@
+[package]
+name = "doctor-agent"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "codex-log-agent"
+path = "src/main.rs"
+
+[dependencies]
+chrono.workspace = true
+clap.workspace = true
+doctor-config = { path = "../doctor-config", version = "=1.0.0" }
+doctor-core = { path = "../doctor-core", version = "=1.0.0" }
+doctor-notify = { path = "../doctor-notify", version = "=1.0.0" }
+doctor-os = { path = "../doctor-os", version = "=1.0.0" }
+doctor-policy = { path = "../doctor-policy", version = "=1.0.0" }
+doctor-sqlite = { path = "../doctor-sqlite", version = "=1.0.0" }
+serde.workspace = true
+serde_json.workspace = true
+zstd.workspace = true
+
+[target.'cfg(any(target_os = "linux", target_os = "macos"))'.dependencies]
+directories.workspace = true
+
+[dev-dependencies]
+doctor-test-support = { path = "../doctor-test-support", version = "=1.0.0" }
+tempfile.workspace = true
+
+[lints]
+workspace = true

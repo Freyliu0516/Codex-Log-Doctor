@@ -1,0 +1,52 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+Subject: [PATCH] state: default SQLite log persistence to WARN
+
+Keep filtering at the SQLite layer so console and environment filters cannot
+accidentally enable high-volume persistence. Add a 100k event regression test.
+
+diff --git a/codex-rs/state/src/log_db.rs b/codex-rs/state/src/log_db.rs
+--- a/codex-rs/state/src/log_db.rs
++++ b/codex-rs/state/src/log_db.rs
+@@ -39,7 +39,7 @@ const LOG_FLUSH_INTERVAL: Duration = Duration::from_secs(2);
+ 
+ pub fn default_filter() -> Targets {
+     Targets::new()
+-        .with_default(LevelFilter::TRACE)
++        .with_default(LevelFilter::WARN)
+         .with_target("hyper_util", LevelFilter::WARN)
+         .with_target("log", LevelFilter::OFF)
+         .with_target("codex_otel.log_only", LevelFilter::OFF)
+diff --git a/codex-rs/state/src/log_db_filter_tests.rs b/codex-rs/state/src/log_db_filter_tests.rs
+--- a/codex-rs/state/src/log_db_filter_tests.rs
++++ b/codex-rs/state/src/log_db_filter_tests.rs
+@@ -21,11 +21,15 @@ async fn sqlite_sink_drops_low_level_opentelemetry_sdk_logs() {
+     tracing::trace!(target: "opentelemetry_sdk", "dropped-trace");
+     tracing::debug!(target: "opentelemetry_sdk", "dropped-debug");
+-    tracing::info!(target: "opentelemetry_sdk", "retained-info");
+-    tracing::trace!(target: "codex_state", "retained-trace");
++    tracing::info!(target: "opentelemetry_sdk", "dropped-info");
++    tracing::warn!(target: "codex_state", "retained-warn");
+     tracing::trace!(
+         target: "codex_api::responses_websocket_timing",
+         payload = "complete timing payload",
+         "dropped-websocket-timing"
+     );
++    for _ in 0..100_000 {
++        tracing::trace!(target: "opentelemetry_sdk", "dropped-stress-trace");
++        tracing::debug!(target: "codex_state", "dropped-stress-debug");
++    }
+ 
+     layer.flush().await;
+@@ -44,9 +48,6 @@ async fn sqlite_sink_drops_low_level_opentelemetry_sdk_logs() {
+             ))
+             .collect::<Vec<_>>(),
+-        vec![
+-            ("INFO", "opentelemetry_sdk", Some("retained-info")),
+-            ("TRACE", "codex_state", Some("retained-trace")),
+-        ]
++        vec![("WARN", "codex_state", Some("retained-warn"))]
+     );
+ 
+     let _ = tokio::fs::remove_dir_all(codex_home).await;
+-- 
+2.50.0

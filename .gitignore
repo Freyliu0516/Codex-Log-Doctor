@@ -1,0 +1,14 @@
+/target/
+/tmp/
+/.idea/
+/.vscode/
+/.codex-log-doctor.lock
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.age
+*.zip
+*.jsonl.zst
+coverage/
+dist/
+.DS_Store

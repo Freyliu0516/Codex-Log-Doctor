@@ -1,0 +1,6 @@
+name=doctor-benchmarks
+started_at=2026-07-13T17:18:09.4391402+00:00
+ended_at=2026-07-13T17:18:12.9638532+00:00
+exit_code=0
+command=codex-log-bench.exe --scenario all
+structured_output=../b01-b18.jsonl

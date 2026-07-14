@@ -1,0 +1,28 @@
+[package]
+name = "doctor-benchmark"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "codex-log-bench"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+doctor-core = { path = "../doctor-core", version = "=1.0.0" }
+doctor-maintenance = { path = "../doctor-maintenance", version = "=1.0.0" }
+doctor-privacy = { path = "../doctor-privacy", version = "=1.0.0" }
+doctor-report = { path = "../doctor-report", version = "=1.0.0" }
+doctor-sqlite = { path = "../doctor-sqlite", version = "=1.0.0" }
+doctor-test-support = { path = "../doctor-test-support", version = "=1.0.0" }
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+sysinfo.workspace = true
+zip.workspace = true
+
+[lints]
+workspace = true

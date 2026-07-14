@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="social-title social-desc">
+  <title id="social-title">Codex Log Doctor</title>
+  <desc id="social-desc">Detect SQLite TRACE churn, measure process writes, and apply reversible guardrails. Content-blind, offline, and open source.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#102a43"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#000000" flood-opacity="0.30"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#background)"/>
+  <circle cx="1110" cy="105" r="230" fill="#38bdf8" opacity="0.05"/>
+  <circle cx="1025" cy="570" r="300" fill="#22c55e" opacity="0.045"/>
+  <path d="M0 562 C240 490 420 622 690 535 S1060 470 1280 545" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.11"/>
+
+  <g transform="translate(82 92)">
+    <rect x="0" y="0" width="8" height="456" rx="4" fill="url(#accent)"/>
+    <text x="42" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="3" fill="#f8fafc">CODEX LOG DOCTOR</text>
+    <rect x="42" y="91" width="540" height="4" rx="2" fill="url(#accent)"/>
+
+    <g font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="500" fill="#dbeafe">
+      <circle cx="58" cy="166" r="7" fill="#22c55e"/>
+      <text x="84" y="178">Detect SQLite TRACE churn</text>
+      <circle cx="58" cy="232" r="7" fill="#22c55e"/>
+      <text x="84" y="244">Measure process writes</text>
+      <circle cx="58" cy="298" r="7" fill="#22c55e"/>
+      <text x="84" y="310">Apply reversible guardrails</text>
+    </g>
+
+    <text x="42" y="418" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="400" letter-spacing="1" fill="#94a3b8">Content-blind. Offline. Open source.</text>
+  </g>
+
+  <g transform="translate(946 178)" filter="url(#soft-shadow)">
+    <ellipse cx="110" cy="42" rx="108" ry="40" fill="#173a53" stroke="#7dd3fc" stroke-width="3"/>
+    <path d="M2 42v178c0 22 48 40 108 40s108-18 108-40V42" fill="#102a43" stroke="#7dd3fc" stroke-width="3"/>
+    <path d="M2 101c0 22 48 40 108 40s108-18 108-40M2 160c0 22 48 40 108 40s108-18 108-40" fill="none" stroke="#7dd3fc" stroke-width="3" opacity="0.65"/>
+    <path d="M36 213h35l15-30 25 55 22-43 14 18h38" fill="none" stroke="#4ade80" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

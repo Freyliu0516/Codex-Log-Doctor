@@ -1,0 +1,45 @@
+name: upstream-drift
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 5 * * 2'
+  pull_request:
+    paths:
+      - upstream/**
+      - .github/workflows/upstream-drift.yml
+
+permissions:
+  contents: read
+
+jobs:
+  patch-applies-to-pinned-base:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: doctor
+      - name: Clone pinned Codex source
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=$(sed -n 's/^Base commit: //p' doctor/upstream/verification/codex-commit.txt)
+          test -n "$base"
+          git clone --filter=blob:none https://github.com/openai/codex.git codex
+          git -C codex checkout "$base"
+      - name: Verify portable patch
+        run: git -C codex apply --check ../doctor/upstream/patches/codex-persistent-log-filter.patch
+
+  report-head-drift:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: doctor
+      - name: Check whether the patch still applies to upstream HEAD
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth 1 https://github.com/openai/codex.git codex-head
+          git -C codex-head apply --check ../doctor/upstream/patches/codex-persistent-log-filter.patch

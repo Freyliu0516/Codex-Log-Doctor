@@ -1,0 +1,13 @@
+[package]
+name = "doctor-policy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+doctor-config = { path = "../doctor-config", version = "=1.0.0" }
+doctor-core = { path = "../doctor-core", version = "=1.0.0" }
+
+[lints]
+workspace = true

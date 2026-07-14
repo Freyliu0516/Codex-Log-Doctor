@@ -1,0 +1,23 @@
+[package]
+name = "doctor-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+serde_json = "1"
+doctor-privacy = { version = "=1.0.0", path = "../crates/doctor-privacy" }
+
+[[bin]]
+name = "privacy_json"
+path = "fuzz_targets/privacy_json.rs"
+test = false
+doc = false
+bench = false
+
+[workspace]
+members = ["."]
