@@ -16,7 +16,7 @@ jobs:
   patch-applies-to-pinned-base:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: doctor
       - name: Clone pinned Codex source
@@ -34,7 +34,7 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: true
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: doctor
       - name: Check whether the patch still applies to upstream HEAD
